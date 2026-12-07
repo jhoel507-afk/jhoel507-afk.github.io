@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jhoel507_afk.twa",
+        "sha256_cert_fingerprints": ["60:DF:81:BB:89:2A:BB:43:C9:78:40:EB:68:04:91:DE:AF:FD:7D:DB:85:5E:15:A7:07:ED:F8:A6:18:96:55:57"]
+      }
+    }]
